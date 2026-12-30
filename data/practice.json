@@ -1,0 +1,2715 @@
+{
+ "sets": [
+  {
+   "id": "set-daily",
+   "title": "每日一练",
+   "desc": "按学段与当前册次组卷，6 题 10 分钟内完成"
+  },
+  {
+   "id": "pb-shuyushi",
+   "title": "数与式专项",
+   "desc": "有理数、整式、实数、二次根式、分式"
+  },
+  {
+   "id": "pb-fangcheng",
+   "title": "方程与不等式专项",
+   "desc": "一元一次方程、二元一次方程组、不等式组、一元二次方程"
+  },
+  {
+   "id": "pb-hanshu",
+   "title": "函数专项",
+   "desc": "平面直角坐标系、一次函数、二次函数、反比例函数"
+  },
+  {
+   "id": "pb-tuxing",
+   "title": "图形与几何专项",
+   "desc": "三角形、全等、轴对称、勾股、四边形、旋转、圆、相似、锐角三角函数"
+  },
+  {
+   "id": "pb-tongji",
+   "title": "统计与概率专项",
+   "desc": "数据的收集整理描述、数据分析、随机事件的概率"
+  },
+  {
+   "id": "pb-zonghe",
+   "title": "综合与实践专项",
+   "desc": "数学建模、跨章节应用与解答题规范"
+  },
+  {
+   "id": "sync-qc",
+   "title": "小初衔接同步",
+   "desc": "分数小数、简易方程、平面图形与负数入门",
+   "book": "qc"
+  },
+  {
+   "id": "sync-7a",
+   "title": "七上同步",
+   "desc": "有理数、有理数运算、代数式、整式加减、一元一次方程、几何初步",
+   "book": "7a"
+  },
+  {
+   "id": "sync-7b",
+   "title": "七下同步",
+   "desc": "相交线与平行线、实数、坐标系、二元一次方程组、不等式、数据",
+   "book": "7b"
+  },
+  {
+   "id": "sync-8a",
+   "title": "八上同步",
+   "desc": "三角形、全等、轴对称、整式乘法、因式分解、分式",
+   "book": "8a"
+  },
+  {
+   "id": "sync-8b",
+   "title": "八下同步",
+   "desc": "二次根式、勾股定理、四边形、函数、一次函数、数据分析",
+   "book": "8b"
+  },
+  {
+   "id": "sync-9a",
+   "title": "九上同步",
+   "desc": "一元二次方程、二次函数、反比例函数、旋转、圆、直线与圆",
+   "book": "9a"
+  },
+  {
+   "id": "sync-9b",
+   "title": "九下同步",
+   "desc": "相似、锐角三角函数、投影与视图、随机事件的概率",
+   "book": "9b"
+  },
+  {
+   "id": "pb-qc",
+   "title": "小初衔接专项",
+   "desc": "计算、方程、图形与学习习惯"
+  },
+  {
+   "id": "pb-g1",
+   "title": "初一同步专项",
+   "desc": "七上、七下教材重点同步练"
+  },
+  {
+   "id": "pb-g2",
+   "title": "初二同步专项",
+   "desc": "八上、八下教材重点同步练"
+  },
+  {
+   "id": "pb-g3",
+   "title": "中考冲刺专项",
+   "desc": "九上、九下同步与全卷限时"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-qc-1",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "分数与小数",
+   "section": "分数与小数 · 分数加减",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "异分母加减"
+   ],
+   "template": "分数加减",
+   "stem": "计算 3/4 + 1/2 的结果是（　）",
+   "options": [
+    "5/4",
+    "4/6",
+    "1/2",
+    "2/3"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "通分为 3/4+2/4=5/4，即 1 又 1/4。"
+  },
+  {
+   "id": "q-qc-2",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "分数与小数",
+   "section": "分数与小数 · 运算律简算",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "乘法结合律"
+   ],
+   "template": "运算律简算",
+   "stem": "用简便方法计算：25×32×125＝______",
+   "answerText": "100000",
+   "accept": [
+    "100000",
+    "100000"
+   ],
+   "explain": "32=4×8，原式=(25×4)×(8×125)=100×1000=100000。"
+  },
+  {
+   "id": "q-qc-3",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "简易方程",
+   "section": "简易方程 · 等式性质解方程",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "一元一次方程"
+   ],
+   "template": "等式性质解方程",
+   "stem": "解方程：3x+5=20，x＝______",
+   "answerText": "5",
+   "accept": [
+    "5"
+   ],
+   "explain": "两边同时减 5 得 3x=15，再除以 3 得 x=5。"
+  },
+  {
+   "id": "q-qc-4",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "简易方程",
+   "section": "简易方程 · 解比例",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "比例基本性质"
+   ],
+   "template": "解比例",
+   "stem": "若 3∶x=6∶10，则 x 的值是（　）",
+   "options": [
+    "2",
+    "5",
+    "18",
+    "20"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "内项积等于外项积：6x=30，x=5。"
+  },
+  {
+   "id": "q-qc-5",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "平面图形",
+   "section": "平面图形 · 三角形内角和",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "内角和"
+   ],
+   "template": "三角形内角和",
+   "stem": "一个三角形有两个内角分别是 50° 和 60°，第三个内角是（　）",
+   "options": [
+    "60°",
+    "70°",
+    "80°",
+    "90°"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "三角形内角和为 180°，180°-50°-60°=70°。"
+  },
+  {
+   "id": "q-qc-6",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "平面图形",
+   "section": "平面图形 · 三角形面积",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "面积公式"
+   ],
+   "template": "三角形面积",
+   "stem": "一个三角形的底是 6 厘米，对应的高是 4 厘米，面积是______平方厘米。",
+   "answerText": "12",
+   "accept": [
+    "12"
+   ],
+   "explain": "S=ah÷2=6×4÷2=12（平方厘米）。"
+  },
+  {
+   "id": "q-qc-7",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "平面图形",
+   "section": "平面图形 · 圆的面积",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "圆的面积"
+   ],
+   "template": "圆的面积",
+   "stem": "一个圆的半径是 3 厘米，它的面积是______平方厘米。（π 取 3.14）",
+   "answerText": "28.26",
+   "accept": [
+    "28.26"
+   ],
+   "explain": "S=πr²=3.14×3²=28.26（平方厘米）。"
+  },
+  {
+   "id": "q-qc-14",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "平面图形",
+   "section": "平面图形 · 面积单位进率",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "单位换算"
+   ],
+   "template": "面积单位进率",
+   "stem": "3.5 平方米等于（　）平方厘米",
+   "options": [
+    "350",
+    "3500",
+    "35000",
+    "350000"
+   ],
+   "answer": 2,
+   "answerText": "C",
+   "explain": "1 平方米=10000 平方厘米，3.5×10000=35000。"
+  },
+  {
+   "id": "q-qc-8",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "负数初步",
+   "section": "负数初步 · 正负数的意义",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "相反意义的量"
+   ],
+   "template": "正负数的意义",
+   "stem": "如果收入 50 元记作 +50 元，那么支出 30 元应记作（　）",
+   "options": [
+    "+30 元",
+    "-30 元",
+    "30 元",
+    "-50 元"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "收入与支出是相反意义的量，收入为正，则支出为负，记作 -30 元。"
+  },
+  {
+   "id": "q-qc-9",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "负数初步",
+   "section": "负数初步 · 绝对值",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "绝对值"
+   ],
+   "template": "绝对值",
+   "stem": "|-5| 的值是（　）",
+   "options": [
+    "-5",
+    "0",
+    "5",
+    "±5"
+   ],
+   "answer": 2,
+   "answerText": "C",
+   "explain": "绝对值表示到原点的距离，|-5|=5。"
+  },
+  {
+   "id": "q-qc-10",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "负数初步",
+   "section": "负数初步 · 代数式求值",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "代入求值"
+   ],
+   "template": "代数式求值",
+   "stem": "当 x=-2 时，代数式 2x+1 的值是______。",
+   "answerText": "-3",
+   "accept": [
+    "-3"
+   ],
+   "explain": "2×(-2)+1=-4+1=-3。"
+  },
+  {
+   "id": "q-qc-11",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "负数初步",
+   "section": "负数初步 · 合并同类项",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "同类项"
+   ],
+   "template": "合并同类项",
+   "stem": "合并同类项 3x+5x-2x 的结果是（　）",
+   "options": [
+    "6x",
+    "10x",
+    "6x³",
+    "x"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "(3+5-2)x=6x。"
+  },
+  {
+   "id": "q-qc-12",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "综合应用",
+   "section": "综合应用 · 分数应用题",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "分数应用"
+   ],
+   "template": "分数应用题",
+   "stem": "一本书共 120 页，小明第一天读了全书的 1/3，第二天读了余下的 1/2。两天后还剩多少页没读？",
+   "answerText": "第一天读 120×1/3=40 页，余下 80 页；第二天读 80×1/2=40 页；还剩 120-40-40=40 页。",
+   "explain": "先求第一天后余下的页数，再求第二天读的页数，最后用总数减去两天读的。注意“余下的 1/2”不是全书的 1/2。"
+  },
+  {
+   "id": "q-qc-13",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-qc",
+    "pb-qc"
+   ],
+   "book": "qc",
+   "chapter": "综合应用",
+   "section": "综合应用 · 行程相遇问题",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "行程问题"
+   ],
+   "template": "行程相遇问题",
+   "stem": "甲、乙两地相距 180 千米，两辆车同时从两地相向开出，速度分别是 50 千米/时和 40 千米/时。经过几小时两车相遇？",
+   "answerText": "设经过 x 小时相遇，则 50x+40x=180，90x=180，x=2。答：经过 2 小时相遇。",
+   "explain": "相遇问题中两车路程之和等于总路程，用“速度和×时间=总路程”列方程。"
+  },
+  {
+   "id": "q-7a-1",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第1章 有理数",
+   "section": "第1章 有理数 · 有理数大小比较",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "有理数比较"
+   ],
+   "template": "有理数大小比较",
+   "stem": "下列各数中最小的是（　）",
+   "options": [
+    "-5",
+    "-3",
+    "0",
+    "2"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "正数大于 0，0 大于负数；两个负数绝对值大的反而小，|-5|>|-3|，所以 -5 最小。"
+  },
+  {
+   "id": "q-7a-2",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第1章 有理数",
+   "section": "第1章 有理数 · 乘方的符号",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "乘方"
+   ],
+   "template": "乘方的符号",
+   "stem": "计算 -2⁴ 的结果是（　）",
+   "options": [
+    "16",
+    "-16",
+    "8",
+    "-8"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "-2⁴ 表示 2⁴ 的相反数，2⁴=16，所以 -2⁴=-16；(-2)⁴ 才是 16。"
+  },
+  {
+   "id": "q-7a-3",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第1章 有理数",
+   "section": "第1章 有理数 · 有理数除法",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "有理数除法"
+   ],
+   "template": "有理数除法",
+   "stem": "计算：(-12)÷(-3/4)＝______",
+   "answerText": "16",
+   "accept": [
+    "16"
+   ],
+   "explain": "除以 -3/4 等于乘 -4/3，(-12)×(-4/3)=16。"
+  },
+  {
+   "id": "q-7a-4",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第1章 有理数",
+   "section": "第1章 有理数 · 科学记数法",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "科学记数法"
+   ],
+   "template": "科学记数法",
+   "stem": "把 32000000 用科学记数法表示为______。",
+   "answerText": "3.2×10^7",
+   "accept": [
+    "3.2×10⁷",
+    "3.2x10^7",
+    "3.2*10^7"
+   ],
+   "explain": "科学记数法 a×10ⁿ 中 1≤|a|<10，n 等于原数整数位数减 1，8-1=7，所以是 3.2×10⁷。"
+  },
+  {
+   "id": "q-7a-5",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第3章 代数式",
+   "section": "第3章 代数式 · 列代数式",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "列代数式"
+   ],
+   "template": "列代数式",
+   "stem": "用代数式表示“a 的 2 倍与 b 的差”，正确的是（　）",
+   "options": [
+    "2a-b",
+    "2(a-b)",
+    "a-2b",
+    "2b-a"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "a 的 2 倍是 2a，再与 b 作差得 2a-b。"
+  },
+  {
+   "id": "q-7a-6",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第4章 整式的加减",
+   "section": "第4章 整式的加减 · 同类项",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "同类项"
+   ],
+   "template": "同类项",
+   "stem": "下列单项式中，与 2a²b 是同类项的是（　）",
+   "options": [
+    "2ab²",
+    "-3a²b",
+    "a²b²",
+    "2ab"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "同类项要求所含字母相同，且相同字母的指数也相同；-3a²b 与 2a²b 都含 a²b，是同类项。"
+  },
+  {
+   "id": "q-7a-7",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第4章 整式的加减",
+   "section": "第4章 整式的加减 · 去括号",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "去括号"
+   ],
+   "template": "去括号",
+   "stem": "化简：a-(2a-3b)＝______",
+   "answerText": "-a+3b",
+   "accept": [
+    "-a+3b",
+    "3b-a"
+   ],
+   "explain": "括号前是负号，去括号后括号内各项都变号：a-2a+3b=-a+3b。"
+  },
+  {
+   "id": "q-7a-8",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第5章 一元一次方程",
+   "section": "第5章 一元一次方程 · 等式的基本性质",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "等式性质"
+   ],
+   "template": "等式的基本性质",
+   "stem": "由 x/3=2 得到 x=6，依据的是（　）",
+   "options": [
+    "等式两边同时加 3",
+    "等式两边同时乘 3",
+    "等式两边同时除以 3",
+    "合并同类项"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "等式两边同时乘同一个数 3，等式仍成立，所以 x=6。"
+  },
+  {
+   "id": "q-7a-9",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第5章 一元一次方程",
+   "section": "第5章 一元一次方程 · 解一元一次方程",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "解方程"
+   ],
+   "template": "解一元一次方程",
+   "stem": "解方程：2(x-1)=x+3，x＝______",
+   "answerText": "5",
+   "accept": [
+    "5"
+   ],
+   "explain": "去括号得 2x-2=x+3，移项得 2x-x=3+2，所以 x=5。"
+  },
+  {
+   "id": "q-7a-10",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第5章 一元一次方程",
+   "section": "第5章 一元一次方程 · 一元一次方程应用",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "方程应用"
+   ],
+   "template": "一元一次方程应用",
+   "stem": "学校买来篮球和足球共 20 个，篮球每个 80 元，足球每个 60 元，一共花了 1440 元。篮球和足球各买了多少个？",
+   "answerText": "设买篮球 x 个，则足球 (20-x) 个。列方程 80x+60(20-x)=1440，解得 20x=240，x=12，20-x=8。答：篮球 12 个，足球 8 个。",
+   "explain": "找两个等量关系：个数之和为 20，总价之和为 1440。设一个未知数，另一个用含它的式子表示，再列一元一次方程。"
+  },
+  {
+   "id": "q-7a-11",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第6章 几何图形初步",
+   "section": "第6章 几何图形初步 · 面动成体",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "面动成体"
+   ],
+   "template": "面动成体",
+   "stem": "把一个直角三角形绕它的一条直角边所在直线旋转一周，得到的几何体是（　）",
+   "options": [
+    "圆柱",
+    "圆锥",
+    "球",
+    "正方体"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "直角三角形绕一条直角边旋转一周，得到圆锥；长方形绕一边旋转得到圆柱。"
+  },
+  {
+   "id": "q-7a-12",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第6章 几何图形初步",
+   "section": "第6章 几何图形初步 · 线段中点",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "线段中点"
+   ],
+   "template": "线段中点",
+   "stem": "已知线段 AB=10，点 M 是 AB 的中点，则 AM＝______。",
+   "answerText": "5",
+   "accept": [
+    "5"
+   ],
+   "explain": "中点把线段分成相等的两部分，AM=AB÷2=5。"
+  },
+  {
+   "id": "q-7a-13",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "第6章 几何图形初步",
+   "section": "第6章 几何图形初步 · 余角",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "余角"
+   ],
+   "template": "余角",
+   "stem": "一个角是 35°，它的余角是（　）",
+   "options": [
+    "35°",
+    "55°",
+    "145°",
+    "65°"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "和为 90° 的两个角互为余角，90°-35°=55°。"
+  },
+  {
+   "id": "q-7a-14",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-7a",
+    "pb-g1"
+   ],
+   "book": "7a",
+   "chapter": "综合应用",
+   "section": "综合应用 · 工程问题",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "工程问题"
+   ],
+   "template": "工程问题",
+   "stem": "一项工程，甲单独做 10 天完成，乙单独做 15 天完成。甲、乙合作，几天可以完成这项工程？",
+   "answerText": "把工作总量看作 1，甲的效率是 1/10，乙的效率是 1/15。合作效率 1/10+1/15=1/6，时间 1÷1/6=6（天）。",
+   "explain": "工程问题把工作总量设为 1，合作效率等于各自效率之和，再用“工作时间=工作总量÷效率”求解。"
+  },
+  {
+   "id": "q-7b-1",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第7章 相交线与平行线",
+   "section": "第7章 相交线与平行线 · 对顶角",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "对顶角"
+   ],
+   "template": "对顶角",
+   "stem": "两条直线相交，若其中一个角是 70°，则它的对顶角是（　）",
+   "options": [
+    "20°",
+    "70°",
+    "110°",
+    "140°"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "对顶角相等，所以是 70°；邻补角才是 110°。"
+  },
+  {
+   "id": "q-7b-2",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第7章 相交线与平行线",
+   "section": "第7章 相交线与平行线 · 平行线的判定",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "平行判定"
+   ],
+   "template": "平行线的判定",
+   "stem": "若 ∠1 与 ∠2 是内错角，且 ∠1=∠2，则可以得到（　）",
+   "options": [
+    "两直线平行",
+    "两直线垂直",
+    "∠1 与 ∠2 互补",
+    "无法判断"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "内错角相等，两直线平行。"
+  },
+  {
+   "id": "q-7b-3",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第7章 相交线与平行线",
+   "section": "第7章 相交线与平行线 · 平行线的性质",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "平行性质"
+   ],
+   "template": "平行线的性质",
+   "stem": "已知 AB∥CD，∠1 与 ∠2 是同旁内角，若 ∠1=65°，则 ∠2＝______。",
+   "answerText": "115°",
+   "accept": [
+    "115°",
+    "115"
+   ],
+   "explain": "两直线平行，同旁内角互补，∠2=180°-65°=115°。"
+  },
+  {
+   "id": "q-7b-4",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第7章 相交线与平行线",
+   "section": "第7章 相交线与平行线 · 平移",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "平移"
+   ],
+   "template": "平移",
+   "stem": "关于平移，下列说法正确的是（　）",
+   "options": [
+    "平移会改变图形的形状",
+    "平移会改变图形的大小",
+    "平移后对应线段平行（或在同一直线上）且相等",
+    "平移后对应角不相等"
+   ],
+   "answer": 2,
+   "answerText": "C",
+   "explain": "平移不改变图形的形状和大小，对应线段平行（或在同一直线上）且相等，对应角相等。"
+  },
+  {
+   "id": "q-7b-5",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第8章 实数",
+   "section": "第8章 实数 · 算术平方根",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "平方根"
+   ],
+   "template": "算术平方根",
+   "stem": "16 的算术平方根是（　）",
+   "options": [
+    "±4",
+    "4",
+    "-4",
+    "8"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "算术平方根是正的平方根；16 的平方根是 ±4，算术平方根是 4。"
+  },
+  {
+   "id": "q-7b-6",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第8章 实数",
+   "section": "第8章 实数 · 立方根",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "立方根"
+   ],
+   "template": "立方根",
+   "stem": "计算：∛(-8)＝______",
+   "answerText": "-2",
+   "accept": [
+    "-2"
+   ],
+   "explain": "(-2)³=-8，所以 ∛(-8)=-2。"
+  },
+  {
+   "id": "q-7b-7",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第8章 实数",
+   "section": "第8章 实数 · 无理数",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "无理数"
+   ],
+   "template": "无理数",
+   "stem": "下列各数中是无理数的是（　）",
+   "options": [
+    "22/7",
+    "π",
+    "√9",
+    "0.333…"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "π 是无限不循环小数，是无理数；22/7 是分数，√9=3，0.333… 是循环小数，都是有理数。"
+  },
+  {
+   "id": "q-7b-8",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第9章 平面直角坐标系",
+   "section": "第9章 平面直角坐标系 · 点的坐标与象限",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "平面直角坐标系"
+   ],
+   "template": "点的坐标与象限",
+   "stem": "点 A(-3,2) 在平面直角坐标系中位于（　）",
+   "options": [
+    "第一象限",
+    "第二象限",
+    "第三象限",
+    "第四象限"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "横坐标 -3<0，纵坐标 2>0，符号为 (-,+)，在第二象限。"
+  },
+  {
+   "id": "q-7b-9",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第10章 二元一次方程组",
+   "section": "第10章 二元一次方程组 · 解二元一次方程组",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "加减消元"
+   ],
+   "template": "解二元一次方程组",
+   "stem": "解方程组 x+y=5，2x-y=1，结果是______。（写成“x=…，y=…”）",
+   "answerText": "x=2,y=3",
+   "accept": [
+    "x=2 y=3",
+    "x2y3"
+   ],
+   "explain": "两式相加得 3x=6，x=2；代入 x+y=5 得 y=3。"
+  },
+  {
+   "id": "q-7b-10",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第10章 二元一次方程组",
+   "section": "第10章 二元一次方程组 · 二元一次方程组应用",
+   "type": "short",
+   "difficulty": 3,
+   "tags": [
+    "二元一次方程组"
+   ],
+   "template": "二元一次方程组应用",
+   "stem": "鸡兔同笼，共有头 35 个、脚 94 只。鸡和兔各有多少只？",
+   "answerText": "设鸡 x 只、兔 y 只。由题意 x+y=35，2x+4y=94。解得 y=12，x=23。答：鸡 23 只，兔 12 只。",
+   "explain": "两个等量关系：头数之和 35，脚数之和 94。用二元一次方程组求解，解完代回检验。"
+  },
+  {
+   "id": "q-7b-11",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第11章 不等式与不等式组",
+   "section": "第11章 不等式与不等式组 · 不等式的基本性质",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "不等式性质"
+   ],
+   "template": "不等式的基本性质",
+   "stem": "不等式 -2x>6 的解集是（　）",
+   "options": [
+    "x>3",
+    "x<-3",
+    "x> -3",
+    "x<3"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "两边同时除以 -2，不等号方向改变，得 x<-3。"
+  },
+  {
+   "id": "q-7b-12",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第11章 不等式与不等式组",
+   "section": "第11章 不等式与不等式组 · 解一元一次不等式组",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "不等式组"
+   ],
+   "template": "解一元一次不等式组",
+   "stem": "不等式组 x>2 且 x≤5 的解集是______。",
+   "answerText": "2<x≤5",
+   "accept": [
+    "2<x≤5",
+    "2<x<=5"
+   ],
+   "explain": "取两个解集的公共部分：大于 2 且小于等于 5，即 2<x≤5。"
+  },
+  {
+   "id": "q-7b-13",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第12章 数据的收集、整理与描述",
+   "section": "第12章 数据的收集、整理与描述 · 调查方式",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "抽样调查"
+   ],
+   "template": "调查方式",
+   "stem": "为了解全校 2000 名学生的视力情况，最合适的调查方式是（　）",
+   "options": [
+    "全面调查",
+    "抽样调查",
+    "只调查一个班",
+    "不调查"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "总体数量大且调查具有破坏性小但耗时长，适合随机抽样调查，样本要有代表性。"
+  },
+  {
+   "id": "q-7b-14",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-7b",
+    "pb-g1"
+   ],
+   "book": "7b",
+   "chapter": "第12章 数据的收集、整理与描述",
+   "section": "第12章 数据的收集、整理与描述 · 扇形统计图",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "扇形图"
+   ],
+   "template": "扇形统计图",
+   "stem": "某班 50 名学生中，喜欢篮球的占 30%。喜欢篮球的有多少人？在扇形统计图中，这一部分对应的圆心角是多少度？",
+   "answerText": "人数：50×30%=15（人）；圆心角：360°×30%=108°。",
+   "explain": "扇形统计图中百分比乘总数得人数，乘 360° 得圆心角。"
+  },
+  {
+   "id": "q-8a-1",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第13章 三角形",
+   "section": "第13章 三角形 · 三角形三边关系",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "三边关系"
+   ],
+   "template": "三角形三边关系",
+   "stem": "一个三角形的两边长分别为 4 和 7，则第三边 x 的取值范围是（　）",
+   "options": [
+    "3<x<11",
+    "3≤x≤11",
+    "x>3",
+    "x<11"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "两边之差<第三边<两边之和，7-4<x<7+4，即 3<x<11。"
+  },
+  {
+   "id": "q-8a-2",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第14章 全等三角形",
+   "section": "第14章 全等三角形 · 全等三角形的判定",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "全等判定"
+   ],
+   "template": "全等三角形的判定",
+   "stem": "下列条件中，不能判定两个三角形全等的是（　）",
+   "options": [
+    "SSS",
+    "SAS",
+    "SSA",
+    "AAS"
+   ],
+   "answer": 2,
+   "answerText": "C",
+   "explain": "SSA（两边及其中一边的对角）不能判定全等；SAS 必须是两边及其夹角。"
+  },
+  {
+   "id": "q-8a-4",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第14章 全等三角形",
+   "section": "第14章 全等三角形 · 角平分线的性质",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "角平分线"
+   ],
+   "template": "角平分线的性质",
+   "stem": "在 △ABC 中，AD 平分 ∠BAC，DE⊥AB 于 E，DF⊥AC 于 F，若 DE=3，则 DF＝______。",
+   "answerText": "3",
+   "accept": [
+    "3"
+   ],
+   "explain": "角平分线上的点到角两边的距离相等，所以 DF=DE=3。"
+  },
+  {
+   "id": "q-8a-3",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第15章 轴对称",
+   "section": "第15章 轴对称 · 等腰三角形的性质",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "等腰三角形"
+   ],
+   "template": "等腰三角形的性质",
+   "stem": "等腰三角形的顶角为 80°，则它的一个底角为______。",
+   "answerText": "50°",
+   "accept": [
+    "50°",
+    "50"
+   ],
+   "explain": "等腰三角形两底角相等，底角=(180°-80°)÷2=50°。"
+  },
+  {
+   "id": "q-8a-5",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第15章 轴对称",
+   "section": "第15章 轴对称 · 30° 角所对的直角边",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "30°角性质"
+   ],
+   "template": "30° 角所对的直角边",
+   "stem": "在直角三角形中，若一个锐角为 30°，斜边长为 8，则 30° 角所对的直角边长为（　）",
+   "options": [
+    "2",
+    "4",
+    "4√3",
+    "8"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "直角三角形中 30° 角所对的直角边等于斜边的一半，8÷2=4。"
+  },
+  {
+   "id": "q-8a-6",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第15章 轴对称",
+   "section": "第15章 轴对称 · 关于坐标轴对称",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "轴对称坐标"
+   ],
+   "template": "关于坐标轴对称",
+   "stem": "点 P(2,-3) 关于 x 轴对称的点的坐标是（　）",
+   "options": [
+    "(-2,-3)",
+    "(2,3)",
+    "(-2,3)",
+    "(3,-2)"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "关于 x 轴对称，横坐标不变、纵坐标互为相反数，得 (2,3)。"
+  },
+  {
+   "id": "q-8a-7",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第16章 整式的乘法",
+   "section": "第16章 整式的乘法 · 幂的运算",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "幂的运算"
+   ],
+   "template": "幂的运算",
+   "stem": "计算：(x²)³·x⁴＝______。",
+   "answerText": "x^10",
+   "accept": [
+    "x^10",
+    "x¹⁰"
+   ],
+   "explain": "幂的乘方指数相乘：(x²)³=x⁶；同底数幂相乘指数相加：x⁶·x⁴=x¹⁰。"
+  },
+  {
+   "id": "q-8a-8",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第16章 整式的乘法",
+   "section": "第16章 整式的乘法 · 平方差公式",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "平方差公式"
+   ],
+   "template": "平方差公式",
+   "stem": "计算：(2x+3)(2x-3)＝______。",
+   "answerText": "4x^2-9",
+   "accept": [
+    "4x²-9",
+    "4x^2-9"
+   ],
+   "explain": "平方差公式 (a+b)(a-b)=a²-b²，得 (2x)²-3²=4x²-9。"
+  },
+  {
+   "id": "q-8a-9",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第17章 因式分解",
+   "section": "第17章 因式分解 · 提公因式与公式法",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "因式分解"
+   ],
+   "template": "提公因式与公式法",
+   "stem": "把 2x²-8 因式分解，结果是（　）",
+   "options": [
+    "2(x²-4)",
+    "2(x+2)(x-2)",
+    "(2x+4)(x-2)",
+    "2(x-2)²"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "先提公因式 2 得 2(x²-4)，再用平方差公式得 2(x+2)(x-2)；分解必须彻底。"
+  },
+  {
+   "id": "q-8a-10",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第17章 因式分解",
+   "section": "第17章 因式分解 · 十字相乘/因式分解",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "因式分解"
+   ],
+   "template": "十字相乘/因式分解",
+   "stem": "分解因式：x²-5x+6＝______。",
+   "answerText": "(x-2)(x-3)",
+   "accept": [
+    "(x-2)(x-3)",
+    "(x-3)(x-2)"
+   ],
+   "explain": "找两个数，积为 6、和为 -5，是 -2 和 -3，所以 x²-5x+6=(x-2)(x-3)。"
+  },
+  {
+   "id": "q-8a-11",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第18章 分式",
+   "section": "第18章 分式 · 分式有意义的条件",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "分式有意义"
+   ],
+   "template": "分式有意义的条件",
+   "stem": "分式 (x-1)/(x+2) 有意义的条件是（　）",
+   "options": [
+    "x≠1",
+    "x≠-2",
+    "x≠2",
+    "x≠-1"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "分母不为 0：x+2≠0，所以 x≠-2。"
+  },
+  {
+   "id": "q-8a-12",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "第18章 分式",
+   "section": "第18章 分式 · 分式的约分",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "分式约分"
+   ],
+   "template": "分式的约分",
+   "stem": "约分：(x²-4)/(x+2)＝______（x≠-2）。",
+   "answerText": "x-2",
+   "accept": [
+    "x-2"
+   ],
+   "explain": "x²-4=(x+2)(x-2)，约去 (x+2) 得 x-2。"
+  },
+  {
+   "id": "q-8a-13",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "综合应用",
+   "section": "综合应用 · 分式方程",
+   "type": "short",
+   "difficulty": 3,
+   "tags": [
+    "分式方程"
+   ],
+   "template": "分式方程",
+   "stem": "解方程：1/(x-1)=2/(x+1)。",
+   "answerText": "两边同乘 (x-1)(x+1)，得 x+1=2(x-1)，解得 x=3。检验：当 x=3 时，(x-1)(x+1)=2×4=8≠0，所以 x=3 是原方程的解。",
+   "explain": "分式方程先去分母化为整式方程，解完必须检验：使最简公分母为 0 的根是增根，要舍去。"
+  },
+  {
+   "id": "q-8a-14",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-8a",
+    "pb-g2"
+   ],
+   "book": "8a",
+   "chapter": "综合应用",
+   "section": "综合应用 · 等腰三角形与全等",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "三线合一"
+   ],
+   "template": "等腰三角形与全等",
+   "stem": "在 △ABC 中，AB=AC，AD 是底边 BC 上的高。若 BD=3，求 BC；并说明 AD 还平分 ∠BAC 的理由。",
+   "answerText": "因为 AB=AC，AD⊥BC，由等腰三角形“三线合一”，AD 也是底边 BC 的中线，所以 BC=2BD=6；同时 AD 是顶角 ∠BAC 的平分线，所以 AD 平分 ∠BAC。",
+   "explain": "等腰三角形三线合一：顶角平分线、底边上的中线、底边上的高互相重合。已知高，则同时得到中线和角平分线。"
+  },
+  {
+   "id": "q-8b-1",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第19章 二次根式",
+   "section": "第19章 二次根式 · 二次根式的性质",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "二次根式性质"
+   ],
+   "template": "二次根式的性质",
+   "stem": "化简 √((-3)²) 的结果是（　）",
+   "options": [
+    "-3",
+    "3",
+    "±3",
+    "9"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "√(a²)=|a|，所以 √((-3)²)=|-3|=3。"
+  },
+  {
+   "id": "q-8b-2",
+   "sets": [
+    "set-daily",
+    "pb-shuyushi",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第19章 二次根式",
+   "section": "第19章 二次根式 · 二次根式加减",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "二次根式化简"
+   ],
+   "template": "二次根式加减",
+   "stem": "计算：√12+√27＝______。",
+   "answerText": "5√3",
+   "accept": [
+    "5√3",
+    "5√3"
+   ],
+   "explain": "√12=2√3，√27=3√3，合并同类二次根式得 5√3。"
+  },
+  {
+   "id": "q-8b-3",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第20章 勾股定理",
+   "section": "第20章 勾股定理 · 勾股定理",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "勾股定理"
+   ],
+   "template": "勾股定理",
+   "stem": "直角三角形的两条直角边分别为 6 和 8，则斜边长为（　）",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "100"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "斜边 c=√(6²+8²)=√100=10。"
+  },
+  {
+   "id": "q-8b-4",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第20章 勾股定理",
+   "section": "第20章 勾股定理 · 勾股定理的逆定理",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "勾股逆定理"
+   ],
+   "template": "勾股定理的逆定理",
+   "stem": "三边长分别为 5、12、13 的三角形是（　）",
+   "options": [
+    "锐角三角形",
+    "直角三角形",
+    "钝角三角形",
+    "等边三角形"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "因为 5²+12²=169=13²，满足勾股定理逆定理，所以是直角三角形。"
+  },
+  {
+   "id": "q-8b-5",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第21章 四边形",
+   "section": "第21章 四边形 · 平行四边形的性质",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "平行四边形"
+   ],
+   "template": "平行四边形的性质",
+   "stem": "下列性质中，平行四边形不一定具有的是（　）",
+   "options": [
+    "对边平行且相等",
+    "对角相等",
+    "对角线互相平分",
+    "对角线相等"
+   ],
+   "answer": 3,
+   "answerText": "D",
+   "explain": "平行四边形对角线互相平分，但不一定相等；对角线相等的平行四边形是矩形。"
+  },
+  {
+   "id": "q-8b-6",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第21章 四边形",
+   "section": "第21章 四边形 · 三角形中位线",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "中位线"
+   ],
+   "template": "三角形中位线",
+   "stem": "在 △ABC 中，D、E 分别是 AB、AC 的中点，若 BC=10，则 DE＝______。",
+   "answerText": "5",
+   "accept": [
+    "5"
+   ],
+   "explain": "三角形中位线平行于第三边且等于第三边的一半，DE=10÷2=5。"
+  },
+  {
+   "id": "q-8b-7",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第21章 四边形",
+   "section": "第21章 四边形 · 矩形的对角线",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "矩形性质"
+   ],
+   "template": "矩形的对角线",
+   "stem": "矩形 ABCD 中，AB=6，BC=8，则对角线 AC 的长为（　）",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "矩形的四个角都是直角，△ABC 是直角三角形，AC=√(6²+8²)=10。"
+  },
+  {
+   "id": "q-8b-8",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第21章 四边形",
+   "section": "第21章 四边形 · 菱形的面积",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "菱形面积"
+   ],
+   "template": "菱形的面积",
+   "stem": "菱形的两条对角线长分别为 6 和 8，则菱形的面积是（　）",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "20"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "菱形面积等于两条对角线乘积的一半：6×8÷2=24。"
+  },
+  {
+   "id": "q-8b-9",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第22章 函数",
+   "section": "第22章 函数 · 自变量取值范围",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "函数定义域"
+   ],
+   "template": "自变量取值范围",
+   "stem": "函数 y=√(x-1)/(x-2) 中，自变量 x 的取值范围是（　）",
+   "options": [
+    "x≥1",
+    "x≥1 且 x≠2",
+    "x>1 且 x≠2",
+    "x≠2"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "被开方数非负：x-1≥0 得 x≥1；分母不为 0：x≠2。综合得 x≥1 且 x≠2。"
+  },
+  {
+   "id": "q-8b-10",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第23章 一次函数",
+   "section": "第23章 一次函数 · 一次函数的图象与性质",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "一次函数图象"
+   ],
+   "template": "一次函数的图象与性质",
+   "stem": "一次函数 y=-2x+4 的图象经过（　）",
+   "options": [
+    "第一、二、三象限",
+    "第一、二、四象限",
+    "第一、三、四象限",
+    "第二、三、四象限"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "k=-2<0，y 随 x 增大而减小；b=4>0，与 y 轴交于正半轴，图象经过第一、二、四象限。"
+  },
+  {
+   "id": "q-8b-11",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第23章 一次函数",
+   "section": "第23章 一次函数 · 待定系数法",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "待定系数法"
+   ],
+   "template": "待定系数法",
+   "stem": "已知一次函数图象经过点 (1,3) 和 (2,5)，则它的解析式为______。",
+   "answerText": "y=2x+1",
+   "accept": [
+    "y=2x+1",
+    "y=2x + 1"
+   ],
+   "explain": "设 y=kx+b，代入得 k+b=3，2k+b=5，解得 k=2，b=1，所以 y=2x+1。"
+  },
+  {
+   "id": "q-8b-12",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第23章 一次函数",
+   "section": "第23章 一次函数 · 一次函数与方程",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "一次函数与方程"
+   ],
+   "template": "一次函数与方程",
+   "stem": "一次函数 y=2x-4 的图象与 x 轴的交点坐标是（　）",
+   "options": [
+    "(0,-4)",
+    "(2,0)",
+    "(-2,0)",
+    "(0,2)"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "令 y=0，2x-4=0，x=2，所以交点坐标为 (2,0)。"
+  },
+  {
+   "id": "q-8b-13",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第24章 数据的分析",
+   "section": "第24章 数据的分析 · 中位数",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "中位数"
+   ],
+   "template": "中位数",
+   "stem": "数据 2，3，3，4，8 的中位数是______。",
+   "answerText": "3",
+   "accept": [
+    "3"
+   ],
+   "explain": "数据已从小到大排列，共 5 个数，处在中间的第三个数是 3，所以中位数是 3。"
+  },
+  {
+   "id": "q-8b-14",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "第24章 数据的分析",
+   "section": "第24章 数据的分析 · 方差与稳定性",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "方差"
+   ],
+   "template": "方差与稳定性",
+   "stem": "甲、乙两名射击运动员最近 5 次成绩的平均环数都是 8.5 环，方差分别为 s甲²=0.4，s乙²=1.6。如果要选一人参加比赛，你会选谁？为什么？",
+   "answerText": "选甲。因为两人平均环数相同，而甲的方差 0.4 小于乙的方差 1.6，方差越小成绩越稳定，所以选甲更合适。",
+   "explain": "平均数相同时比较方差：方差越小，数据波动越小、发挥越稳定。"
+  },
+  {
+   "id": "q-8b-15",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-8b",
+    "pb-g2"
+   ],
+   "book": "8b",
+   "chapter": "综合应用",
+   "section": "综合应用 · 一次函数应用",
+   "type": "short",
+   "difficulty": 3,
+   "tags": [
+    "函数应用"
+   ],
+   "template": "一次函数应用",
+   "stem": "某商店销售一种文具，每件进价 10 元，售价 15 元。若每天销量 y（件）与售价 x（元/件）满足一次函数 y=-2x+50（10≤x≤20）。当售价定为多少元时，每天利润最大？最大利润是多少？",
+   "answerText": "每件利润为 (x-10) 元，每天总利润 W=(x-10)(-2x+50)=-2x²+70x-500=-2(x-17.5)²+112.5。因为 10≤x≤20，x=17.5 时 W 最大，最大利润 112.5 元。",
+   "explain": "总利润=每件利润×销售量，列出二次函数后配方求最值，并检查自变量取值范围。"
+  },
+  {
+   "id": "q-9a-1",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第25章 一元二次方程",
+   "section": "第25章 一元二次方程 · 一般形式与系数",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "一元二次方程"
+   ],
+   "template": "一般形式与系数",
+   "stem": "把方程 3x(x-2)=5 化为一元二次方程的一般形式，其常数项是（　）",
+   "options": [
+    "5",
+    "-5",
+    "6",
+    "-6"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "展开得 3x²-6x=5，移项得 3x²-6x-5=0，常数项是 -5。"
+  },
+  {
+   "id": "q-9a-2",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第25章 一元二次方程",
+   "section": "第25章 一元二次方程 · 配方法",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "配方法"
+   ],
+   "template": "配方法",
+   "stem": "用配方法解方程 x²-6x+5=0，得 x₁＝______，x₂＝______。（按从小到大写）",
+   "answerText": "x₁=1,x₂=5",
+   "accept": [
+    "1 5",
+    "x1=1 x2=5"
+   ],
+   "explain": "移项 x²-6x=-5，两边加 9 得 (x-3)²=4，x-3=±2，所以 x₁=1，x₂=5。"
+  },
+  {
+   "id": "q-9a-3",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第25章 一元二次方程",
+   "section": "第25章 一元二次方程 · 根的判别式",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "判别式"
+   ],
+   "template": "根的判别式",
+   "stem": "一元二次方程 ax²+bx+c=0（a≠0）中，若 Δ=b²-4ac=0，则方程（　）",
+   "options": [
+    "有两个不相等的实数根",
+    "有两个相等的实数根",
+    "没有实数根",
+    "有一个实数根"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "Δ=0 时方程有两个相等的实数根；Δ>0 有两个不等实根，Δ<0 无实根。"
+  },
+  {
+   "id": "q-9a-4",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第25章 一元二次方程",
+   "section": "第25章 一元二次方程 · 因式分解法",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "因式分解法"
+   ],
+   "template": "因式分解法",
+   "stem": "解方程 x²-5x+6=0，得 x＝______。",
+   "answerText": "x=2或x=3",
+   "accept": [
+    "x=2或x=3",
+    "2 3",
+    "x1=2 x2=3"
+   ],
+   "explain": "因式分解得 (x-2)(x-3)=0，所以 x=2 或 x=3。"
+  },
+  {
+   "id": "q-9a-5",
+   "sets": [
+    "set-daily",
+    "pb-fangcheng",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第25章 一元二次方程",
+   "section": "第25章 一元二次方程 · 韦达定理",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "韦达定理"
+   ],
+   "template": "韦达定理",
+   "stem": "方程 2x²-6x+4=0 的两根之和为______。",
+   "answerText": "3",
+   "accept": [
+    "3"
+   ],
+   "explain": "由根与系数的关系，x₁+x₂=-b/a=-(-6)/2=3。"
+  },
+  {
+   "id": "q-9a-6",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第26章 二次函数",
+   "section": "第26章 二次函数 · 二次函数的顶点",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "二次函数顶点"
+   ],
+   "template": "二次函数的顶点",
+   "stem": "二次函数 y=x²-4x+3 的顶点坐标是（　）",
+   "options": [
+    "(2,-1)",
+    "(-2,-1)",
+    "(2,1)",
+    "(-2,1)"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "配方得 y=(x-2)²-1，顶点坐标为 (2,-1)。"
+  },
+  {
+   "id": "q-9a-7",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第26章 二次函数",
+   "section": "第26章 二次函数 · 二次函数图象平移",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "二次函数平移"
+   ],
+   "template": "二次函数图象平移",
+   "stem": "把抛物线 y=2x² 向右平移 2 个单位长度，再向下平移 3 个单位长度，所得抛物线的解析式是（　）",
+   "options": [
+    "y=2(x+2)²-3",
+    "y=2(x-2)²-3",
+    "y=2(x-2)²+3",
+    "y=2(x+2)²+3"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "左加右减对 x：向右 2 得 (x-2)²；上加下减对整体：向下 3 得 -3，所以 y=2(x-2)²-3。"
+  },
+  {
+   "id": "q-9a-8",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第26章 二次函数",
+   "section": "第26章 二次函数 · 二次函数与一元二次方程",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "二次函数与方程"
+   ],
+   "template": "二次函数与一元二次方程",
+   "stem": "二次函数 y=x²-2x-3 的图象与 x 轴交点的坐标是（　）",
+   "options": [
+    "(3,0)，(-1,0)",
+    "(-3,0)，(1,0)",
+    "(3,0)，(1,0)",
+    "(0,-3)，(0,1)"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "令 y=0，x²-2x-3=0，因式分解 (x-3)(x+1)=0，x=3 或 x=-1，交点为 (3,0)、(-1,0)。"
+  },
+  {
+   "id": "q-9a-9",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第27章 反比例函数",
+   "section": "第27章 反比例函数 · 反比例函数图象",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "反比例函数"
+   ],
+   "template": "反比例函数图象",
+   "stem": "反比例函数 y=-6/x 的图象位于（　）",
+   "options": [
+    "第一、三象限",
+    "第二、四象限",
+    "第一、二象限",
+    "第三、四象限"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "k=-6<0，反比例函数图象位于第二、四象限。"
+  },
+  {
+   "id": "q-9a-10",
+   "sets": [
+    "set-daily",
+    "pb-hanshu",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第27章 反比例函数",
+   "section": "第27章 反比例函数 · k 的几何意义",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "k的几何意义"
+   ],
+   "template": "k 的几何意义",
+   "stem": "点 P 在反比例函数 y=4/x 的图象上，过 P 向 x 轴作垂线，垂足为 A，O 为坐标原点，则 △OPA 的面积为______。",
+   "answerText": "2",
+   "accept": [
+    "2"
+   ],
+   "explain": "反比例函数中 |k| 的几何意义：S△=|k|/2=4/2=2。"
+  },
+  {
+   "id": "q-9a-11",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第28章 旋转",
+   "section": "第28章 旋转 · 中心对称",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "中心对称"
+   ],
+   "template": "中心对称",
+   "stem": "点 P(2,-3) 关于原点对称的点的坐标是（　）",
+   "options": [
+    "(-2,3)",
+    "(2,3)",
+    "(-2,-3)",
+    "(3,-2)"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "关于原点对称，横、纵坐标都互为相反数，得 (-2,3)。"
+  },
+  {
+   "id": "q-9a-12",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第29章 圆",
+   "section": "第29章 圆 · 垂径定理",
+   "type": "choice",
+   "difficulty": 2,
+   "tags": [
+    "垂径定理"
+   ],
+   "template": "垂径定理",
+   "stem": "⊙O 的半径为 5，弦 AB=8，则圆心 O 到弦 AB 的距离为（　）",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "作 OC⊥AB 于 C，则 AC=4，OC=√(5²-4²)=3。"
+  },
+  {
+   "id": "q-9a-13",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第29章 圆",
+   "section": "第29章 圆 · 圆周角定理",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "圆周角定理"
+   ],
+   "template": "圆周角定理",
+   "stem": "AB 是 ⊙O 的直径，点 C 在 ⊙O 上，∠ABC=35°，则 ∠BAC＝______。",
+   "answerText": "55°",
+   "accept": [
+    "55°",
+    "55"
+   ],
+   "explain": "AB 是直径，所以 ∠ACB=90°，∠BAC=90°-35°=55°。"
+  },
+  {
+   "id": "q-9a-14",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "第30章 直线与圆的位置关系",
+   "section": "第30章 直线与圆的位置关系 · 切线长定理",
+   "type": "short",
+   "difficulty": 3,
+   "tags": [
+    "切线长定理"
+   ],
+   "template": "切线长定理",
+   "stem": "PA、PB 分别切 ⊙O 于 A、B 两点，PA=6，∠APB=60°。求 PB 的长和 ∠AOP 的度数。",
+   "answerText": "由切线长定理，PB=PA=6；OP 平分 ∠APB，所以 ∠APO=30°。又 OA⊥PA，∠OAP=90°，所以 ∠AOP=90°-30°=60°。",
+   "explain": "圆外一点引两条切线，切线长相等，圆心与该点连线平分两切线的夹角；有切点就连半径得垂直。"
+  },
+  {
+   "id": "q-9a-15",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-9a",
+    "pb-g3"
+   ],
+   "book": "9a",
+   "chapter": "综合应用",
+   "section": "综合应用 · 一元二次方程应用",
+   "type": "short",
+   "difficulty": 3,
+   "tags": [
+    "增长率问题"
+   ],
+   "template": "一元二次方程应用",
+   "stem": "某商品原价 100 元，连续两次降价后售价为 81 元。若两次降价的百分率相同，求平均每次降价的百分率。",
+   "answerText": "设平均每次降价率为 x，则 100(1-x)²=81，得 (1-x)²=0.81，1-x=±0.9，取 x=0.1（x=1.9 不合题意舍去）。答：平均每次降价 10%。",
+   "explain": "增长率问题模型：原量×(1±增长率)ⁿ=末量；解出两个根后要检验是否符合实际意义。"
+  },
+  {
+   "id": "q-9b-1",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第31章 相似",
+   "section": "第31章 相似 · 相似三角形的判定",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "相似判定"
+   ],
+   "template": "相似三角形的判定",
+   "stem": "下列条件中，能判定两个三角形相似的是（　）",
+   "options": [
+    "两边对应成比例且其中一边的对角相等",
+    "两角分别相等",
+    "三边分别相等",
+    "有两边成比例"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "两角分别相等的两个三角形相似；两边成比例且夹角相等的两个三角形相似，SSA 不能判定相似。"
+  },
+  {
+   "id": "q-9b-2",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第31章 相似",
+   "section": "第31章 相似 · 相似三角形的性质",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "相似性质"
+   ],
+   "template": "相似三角形的性质",
+   "stem": "两个相似三角形的相似比为 2∶3，则它们的面积比为（　）",
+   "options": [
+    "2∶3",
+    "4∶9",
+    "3∶2",
+    "8∶27"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "相似三角形面积比等于相似比的平方：(2/3)²=4/9。"
+  },
+  {
+   "id": "q-9b-3",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第31章 相似",
+   "section": "第31章 相似 · 平行线分线段成比例",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "相似判定"
+   ],
+   "template": "平行线分线段成比例",
+   "stem": "在 △ABC 中，DE∥BC，D、E 分别在 AB、AC 上，AD/AB=1/2，BC=10，则 DE＝______。",
+   "answerText": "5",
+   "accept": [
+    "5"
+   ],
+   "explain": "DE∥BC 得 △ADE∽△ABC，DE/BC=AD/AB=1/2，所以 DE=5。"
+  },
+  {
+   "id": "q-9b-4",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第31章 相似",
+   "section": "第31章 相似 · 位似变换",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "位似"
+   ],
+   "template": "位似变换",
+   "stem": "以原点为位似中心，把 △ABC 各顶点的坐标都乘 2，所得图形与原图形的位似比是（　）",
+   "options": [
+    "1∶2",
+    "2∶1",
+    "1∶4",
+    "4∶1"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "坐标都乘 2 表示放大为原来的 2 倍，位似比为 2∶1（新图形∶原图形）。"
+  },
+  {
+   "id": "q-9b-5",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第32章 锐角三角函数",
+   "section": "第32章 锐角三角函数 · 锐角三角函数的定义",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "锐角三角函数"
+   ],
+   "template": "锐角三角函数的定义",
+   "stem": "在 Rt△ABC 中，∠C=90°，AC=3，BC=4，则 sinA 的值是（　）",
+   "options": [
+    "3/5",
+    "4/5",
+    "3/4",
+    "4/3"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "AB=√(3²+4²)=5，sinA=∠A 的对边/斜边=BC/AB=4/5。"
+  },
+  {
+   "id": "q-9b-6",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第32章 锐角三角函数",
+   "section": "第32章 锐角三角函数 · 特殊角三角函数值",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "特殊角"
+   ],
+   "template": "特殊角三角函数值",
+   "stem": "计算：2sin30°+tan45°-cos60°＝______。",
+   "answerText": "3/2",
+   "accept": [
+    "3/2",
+    "1.5"
+   ],
+   "explain": "sin30°=1/2，tan45°=1，cos60°=1/2，原式=2×1/2+1-1/2=1.5=3/2。"
+  },
+  {
+   "id": "q-9b-7",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第32章 锐角三角函数",
+   "section": "第32章 锐角三角函数 · 解直角三角形",
+   "type": "fill",
+   "difficulty": 1,
+   "tags": [
+    "解直角三角形"
+   ],
+   "template": "解直角三角形",
+   "stem": "在 Rt△ABC 中，∠C=90°，∠A=30°，BC=5，则斜边 AB＝______。",
+   "answerText": "10",
+   "accept": [
+    "10"
+   ],
+   "explain": "30° 角所对的直角边等于斜边的一半，所以 AB=2BC=10。"
+  },
+  {
+   "id": "q-9b-8",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第32章 锐角三角函数",
+   "section": "第32章 锐角三角函数 · 坡度",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "坡度"
+   ],
+   "template": "坡度",
+   "stem": "某斜坡的坡度 i=1∶√3，则坡角 α 为（　）",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "75°"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "坡度 i=tanα=1/√3=√3/3，所以 α=30°。"
+  },
+  {
+   "id": "q-9b-9",
+   "sets": [
+    "set-daily",
+    "pb-tuxing",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第33章 投影与视图",
+   "section": "第33章 投影与视图 · 三视图",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "三视图"
+   ],
+   "template": "三视图",
+   "stem": "一个圆柱的主视图和俯视图分别是（　）",
+   "options": [
+    "矩形、圆",
+    "圆、矩形",
+    "矩形、矩形",
+    "圆、圆"
+   ],
+   "answer": 0,
+   "answerText": "A",
+   "explain": "从正面看圆柱是矩形，从上面看是圆。"
+  },
+  {
+   "id": "q-9b-10",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第34章 随机事件的概率",
+   "section": "第34章 随机事件的概率 · 概率的意义",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "概率"
+   ],
+   "template": "概率的意义",
+   "stem": "抛一枚质地均匀的硬币，正面朝上的概率是（　）",
+   "options": [
+    "0",
+    "1/2",
+    "1",
+    "1/4"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "硬币两面等可能，正面朝上的概率为 1/2。"
+  },
+  {
+   "id": "q-9b-11",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第34章 随机事件的概率",
+   "section": "第34章 随机事件的概率 · 列表法求概率",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "列表法"
+   ],
+   "template": "列表法求概率",
+   "stem": "同时掷两枚质地均匀的骰子，点数之和为 7 的概率是______。",
+   "answerText": "1/6",
+   "accept": [
+    "1/6"
+   ],
+   "explain": "共有 36 种等可能结果，和为 7 的有 6 种，概率=6/36=1/6。"
+  },
+  {
+   "id": "q-9b-12",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第34章 随机事件的概率",
+   "section": "第34章 随机事件的概率 · 频率估计概率",
+   "type": "choice",
+   "difficulty": 1,
+   "tags": [
+    "频率估计概率"
+   ],
+   "template": "频率估计概率",
+   "stem": "抛一枚图钉 1000 次，钉尖朝上 620 次，估计钉尖朝上的概率约为（　）",
+   "options": [
+    "0.38",
+    "0.62",
+    "0.5",
+    "0.8"
+   ],
+   "answer": 1,
+   "answerText": "B",
+   "explain": "大量重复试验中频率稳定于概率，用频率估计概率为 620/1000=0.62。"
+  },
+  {
+   "id": "q-9b-13",
+   "sets": [
+    "set-daily",
+    "pb-tongji",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "第34章 随机事件的概率",
+   "section": "第34章 随机事件的概率 · 黄金分割",
+   "type": "fill",
+   "difficulty": 2,
+   "tags": [
+    "黄金分割"
+   ],
+   "template": "黄金分割",
+   "stem": "线段 AB=10，点 C 是靠近点 B 的黄金分割点，则 AC≈______。（精确到 0.01）",
+   "answerText": "6.18",
+   "accept": [
+    "6.18"
+   ],
+   "explain": "黄金比为 (√5-1)/2≈0.618，AC≈10×0.618=6.18。"
+  },
+  {
+   "id": "q-9b-14",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "综合应用",
+   "section": "综合应用 · 相似的应用",
+   "type": "short",
+   "difficulty": 2,
+   "tags": [
+    "相似应用"
+   ],
+   "template": "相似的应用",
+   "stem": "同一时刻，一根长 1.5 米的竹竿在阳光下的影长为 1.2 米，一座旗杆的影长为 8 米。求旗杆的高度。",
+   "answerText": "设旗杆高 h 米。同一时刻物高与影长成比例：h/8=1.5/1.2，解得 h=10。答：旗杆高 10 米。",
+   "explain": "同一时刻、同一地点，太阳光线平行，物高与影长成正比，可用相似三角形或比例式求解。"
+  },
+  {
+   "id": "q-9b-15",
+   "sets": [
+    "set-daily",
+    "pb-zonghe",
+    "sync-9b",
+    "pb-g3"
+   ],
+   "book": "9b",
+   "chapter": "综合应用",
+   "section": "综合应用 · 列表或树状图求概率",
+   "type": "short",
+   "difficulty": 3,
+   "tags": [
+    "树状图"
+   ],
+   "template": "列表或树状图求概率",
+   "stem": "一个不透明的袋子中装有 2 个红球和 1 个白球，它们除颜色外都相同。从袋中随机摸出一个球，不放回，再随机摸出一个球。求两次都摸到红球的概率。",
+   "answerText": "记两个红球为红1、红2，白球为白。用列表或树状图：所有等可能结果为 (红1,红2)(红1,白)(红2,红1)(红2,白)(白,红1)(白,红2) 共 6 种，其中两次都红的有 (红1,红2)(红2,红1) 共 2 种，概率 P=2/6=1/3。",
+   "explain": "两步摸球不放回，用列表或树状图列全 6 种等可能结果，不重不漏；再数出满足条件的结果数。"
+  }
+ ]
+}

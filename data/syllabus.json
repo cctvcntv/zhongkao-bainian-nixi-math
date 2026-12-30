@@ -1,0 +1,1042 @@
+{
+ "howTo": [
+  "按人教版（2024 版）章节顺序铺开：只显示你当前册次及以前学过的内容，后续册次的知识点、题目与公式卡不会提前出现。",
+  "每个知识点按「人话解读 → 对应攻略 → 专项训练 → 公式卡」四步走，掌握度 ≥ 80% 视为通关。",
+  "掌握度来自真实记录：专项正确率 + 对应公式卡记忆状态 + 精讲检测，不做虚的估算。",
+  "先消灭「考频 5 星 + 掌握度最低」的知识点，再按本学段六维权重分配时间。"
+ ],
+ "modules": [
+  {
+   "id": "m-shuyushi",
+   "name": "数与式",
+   "en": "NUMBER & EXPRESSION",
+   "desc": "有理数、代数式、整式、实数、二次根式与分式。运算是数学的地基，先算对，再谈巧。"
+  },
+  {
+   "id": "m-fangcheng",
+   "name": "方程与不等式",
+   "en": "EQUATIONS",
+   "desc": "从一元一次方程到一元二次方程、不等式组：核心是“找等量关系”与“消元降次”。"
+  },
+  {
+   "id": "m-hanshu",
+   "name": "函数",
+   "en": "FUNCTIONS",
+   "desc": "平面直角坐标系、一次函数、二次函数、反比例函数：用图象看变化，用解析式算精确。"
+  },
+  {
+   "id": "m-tuxing",
+   "name": "图形与几何",
+   "en": "GEOMETRY",
+   "desc": "从几何图形初步到全等、四边形、圆、相似：先直观，再推理，关键是辅助线与模型。"
+  },
+  {
+   "id": "m-tongji",
+   "name": "统计与概率",
+   "en": "DATA & CHANCE",
+   "desc": "收集、整理、描述、分析数据，以及用频率估计概率，培养数据观念。"
+  },
+  {
+   "id": "m-zonghe",
+   "name": "综合与实践",
+   "en": "PRACTICE",
+   "desc": "把方程、函数、几何、统计放进真实情境，练建模、表达与解答题规范。"
+  }
+ ],
+ "points": [
+  {
+   "id": "pt-shu-1",
+   "key": "pt-shu-1",
+   "module": "m-shuyushi",
+   "name": "有理数及其运算",
+   "plain": "先定符号，再算绝对值；混合运算按“乘方→乘除→加减”走，同级从左到右。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "7a",
+   "chapter": "第1-2章 有理数 / 有理数的运算",
+   "orderInBook": 1,
+   "sets": [
+    "pb-shuyushi",
+    "sync-7a"
+   ],
+   "playbooks": [
+    "pb-shuyushi",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "jisuan",
+    "yicuo"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-shu-2",
+   "key": "pt-shu-2",
+   "module": "m-shuyushi",
+   "name": "代数式与整式的加减",
+   "plain": "字母像盒子，同类项才能合并；去括号看前面的符号，负号全变号。",
+   "frequency": 4,
+   "difficulty": 1,
+   "book": "7a",
+   "chapter": "第3-4章 代数式 / 整式的加减",
+   "orderInBook": 2,
+   "sets": [
+    "pb-shuyushi",
+    "sync-7a"
+   ],
+   "playbooks": [
+    "pb-shuyushi"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "yicuo"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-shu-3",
+   "key": "pt-shu-3",
+   "module": "m-shuyushi",
+   "name": "平方根、立方根与实数",
+   "plain": "正数平方根有正负一对，算术平方根只取正；立方根唯一，符号跟原数。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "7b",
+   "chapter": "第8章 实数",
+   "orderInBook": 3,
+   "sets": [
+    "pb-shuyushi",
+    "sync-7b"
+   ],
+   "playbooks": [
+    "pb-shuyushi",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-shu-4",
+   "key": "pt-shu-4",
+   "module": "m-shuyushi",
+   "name": "整式的乘法与乘法公式",
+   "plain": "同底相乘指数加，幂的乘方指数乘；平方差、完全平方是两项“母公式”。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8a",
+   "chapter": "第16章 整式的乘法",
+   "orderInBook": 4,
+   "sets": [
+    "pb-shuyushi",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-shuyushi",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-shu-5",
+   "key": "pt-shu-5",
+   "module": "m-shuyushi",
+   "name": "因式分解",
+   "plain": "一提公因式、二套公式、三查彻底；结果必须是几个整式的积。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8a",
+   "chapter": "第17章 因式分解",
+   "orderInBook": 5,
+   "sets": [
+    "pb-shuyushi",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-shuyushi",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-shu-6",
+   "key": "pt-shu-6",
+   "module": "m-shuyushi",
+   "name": "分式与分式方程",
+   "plain": "分母含字母才是分式；有意义看分母≠0，分式方程解完必须检验。",
+   "frequency": 4,
+   "difficulty": 2,
+   "book": "8a",
+   "chapter": "第18章 分式",
+   "orderInBook": 6,
+   "sets": [
+    "pb-shuyushi",
+    "pb-fangcheng",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-fangcheng",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-shu-7",
+   "key": "pt-shu-7",
+   "module": "m-shuyushi",
+   "name": "二次根式",
+   "plain": "先化成最简二次根式，再合并同类二次根式；√(a²)=|a|。",
+   "frequency": 4,
+   "difficulty": 2,
+   "book": "8b",
+   "chapter": "第19章 二次根式",
+   "orderInBook": 7,
+   "sets": [
+    "pb-shuyushi",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-shuyushi",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-fc-1",
+   "key": "pt-fc-1",
+   "module": "m-fangcheng",
+   "name": "一元一次方程",
+   "plain": "五步法：去分母、去括号、移项、合并同类项、系数化为 1；应用题先找等量关系。",
+   "frequency": 5,
+   "difficulty": 1,
+   "book": "7a",
+   "chapter": "第5章 一元一次方程",
+   "orderInBook": 1,
+   "sets": [
+    "pb-fangcheng",
+    "sync-7a"
+   ],
+   "playbooks": [
+    "pb-fangcheng",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "fangfa",
+    "yingyong"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-fc-2",
+   "key": "pt-fc-2",
+   "module": "m-fangcheng",
+   "name": "二元一次方程组",
+   "plain": "代入消元或加减消元，把“两个未知数”变成“一个未知数”，解完回代检验。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "7b",
+   "chapter": "第10章 二元一次方程组",
+   "orderInBook": 2,
+   "sets": [
+    "pb-fangcheng",
+    "sync-7b"
+   ],
+   "playbooks": [
+    "pb-fangcheng",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-fc-3",
+   "key": "pt-fc-3",
+   "module": "m-fangcheng",
+   "name": "不等式与不等式组",
+   "plain": "加减不变号、乘除负数要变号；解集取公共部分：同大取大、同小取小。",
+   "frequency": 4,
+   "difficulty": 2,
+   "book": "7b",
+   "chapter": "第11章 不等式与不等式组",
+   "orderInBook": 3,
+   "sets": [
+    "pb-fangcheng",
+    "sync-7b"
+   ],
+   "playbooks": [
+    "pb-fangcheng",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-fc-4",
+   "key": "pt-fc-4",
+   "module": "m-fangcheng",
+   "name": "分式方程",
+   "plain": "去分母化为整式方程，解完检验；使最简公分母为 0 的根是增根，要舍去。",
+   "frequency": 4,
+   "difficulty": 3,
+   "book": "8a",
+   "chapter": "第18章 分式",
+   "orderInBook": 4,
+   "sets": [
+    "pb-fangcheng",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-fangcheng",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "fangfa",
+    "yicuo"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-fc-5",
+   "key": "pt-fc-5",
+   "module": "m-fangcheng",
+   "name": "一元二次方程",
+   "plain": "直接开平、配方、公式、因式分解四法；判别式定根的情况，韦达定理看两根关系。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9a",
+   "chapter": "第25章 一元二次方程",
+   "orderInBook": 5,
+   "sets": [
+    "pb-fangcheng",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-fangcheng",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "jielun",
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-hs-1",
+   "key": "pt-hs-1",
+   "module": "m-hanshu",
+   "name": "平面直角坐标系",
+   "plain": "横前纵后；四个象限的符号要熟，到 x 轴距离看 |y|、到 y 轴距离看 |x|。",
+   "frequency": 4,
+   "difficulty": 1,
+   "book": "7b",
+   "chapter": "第9章 平面直角坐标系",
+   "orderInBook": 1,
+   "sets": [
+    "pb-hanshu",
+    "sync-7b"
+   ],
+   "playbooks": [
+    "pb-hanshu",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-hs-2",
+   "key": "pt-hs-2",
+   "module": "m-hanshu",
+   "name": "函数的概念与图象",
+   "plain": "每个 x 对应唯一的 y 才是函数；整式全体实数、分式分母非零、根式被开方数非负。",
+   "frequency": 4,
+   "difficulty": 2,
+   "book": "8b",
+   "chapter": "第22章 函数",
+   "orderInBook": 2,
+   "sets": [
+    "pb-hanshu",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-hanshu",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-hs-3",
+   "key": "pt-hs-3",
+   "module": "m-hanshu",
+   "name": "一次函数",
+   "plain": "y=kx+b：k 定增减、b 定与 y 轴交点；待定系数法两点定一条直线。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8b",
+   "chapter": "第23章 一次函数",
+   "orderInBook": 3,
+   "sets": [
+    "pb-hanshu",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-hanshu",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "jielun",
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-hs-4",
+   "key": "pt-hs-4",
+   "module": "m-hanshu",
+   "name": "二次函数",
+   "plain": "a 定开口、-b/2a 定对称轴、顶点定最值；三种解析式按已知条件选。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9a",
+   "chapter": "第26章 二次函数",
+   "orderInBook": 4,
+   "sets": [
+    "pb-hanshu",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-hanshu",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "jielun",
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-hs-5",
+   "key": "pt-hs-5",
+   "module": "m-hanshu",
+   "name": "反比例函数",
+   "plain": "y=k/x，xy=k；k 正一三、k 负二四，增减性在每个象限内谈；矩形面积=|k|。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9a",
+   "chapter": "第27章 反比例函数",
+   "orderInBook": 5,
+   "sets": [
+    "pb-hanshu",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-hanshu",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "jielun"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-1",
+   "key": "pt-tx-1",
+   "module": "m-tuxing",
+   "name": "几何图形初步",
+   "plain": "点动成线、线动成面、面动成体；中点平分线段、角平分线平分角，余角 90°、补角 180°。",
+   "frequency": 4,
+   "difficulty": 1,
+   "book": "7a",
+   "chapter": "第6章 几何图形初步",
+   "orderInBook": 1,
+   "sets": [
+    "pb-tuxing",
+    "sync-7a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-2",
+   "key": "pt-tx-2",
+   "module": "m-tuxing",
+   "name": "相交线与平行线",
+   "plain": "对顶角相等、邻补角互补；判定由角定线、性质由线定角，拐点处作辅助平行线。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "7b",
+   "chapter": "第7章 相交线与平行线",
+   "orderInBook": 2,
+   "sets": [
+    "pb-tuxing",
+    "sync-7b"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-3",
+   "key": "pt-tx-3",
+   "module": "m-tuxing",
+   "name": "三角形",
+   "plain": "两边和>第三边、两边差<第三边；内角和 180°，外角等于不相邻两内角和；中线平分面积。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8a",
+   "chapter": "第13章 三角形",
+   "orderInBook": 3,
+   "sets": [
+    "pb-tuxing",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-4",
+   "key": "pt-tx-4",
+   "module": "m-tuxing",
+   "name": "全等三角形",
+   "plain": "SSS、SAS、ASA、AAS、HL；SSA 不行；有公共边、对顶角、平行线先找现成条件。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8a",
+   "chapter": "第14章 全等三角形",
+   "orderInBook": 4,
+   "sets": [
+    "pb-tuxing",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "fangfa",
+    "moxing"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-5",
+   "key": "pt-tx-5",
+   "module": "m-tuxing",
+   "name": "轴对称与等腰三角形",
+   "plain": "对称轴垂直平分对应点连线；等边对等角、等角对等边、三线合一；30° 角对边是斜边一半。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8a",
+   "chapter": "第15章 轴对称",
+   "orderInBook": 5,
+   "sets": [
+    "pb-tuxing",
+    "sync-8a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "moxing"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-6",
+   "key": "pt-tx-6",
+   "module": "m-tuxing",
+   "name": "勾股定理",
+   "plain": "a²+b²=c²；逆定理由边判直角；3-4-5、5-12-13 等勾股数要熟。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "8b",
+   "chapter": "第20章 勾股定理",
+   "orderInBook": 6,
+   "sets": [
+    "pb-tuxing",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-7",
+   "key": "pt-tx-7",
+   "module": "m-tuxing",
+   "name": "四边形",
+   "plain": "平行四边形对边平行且相等、对角线互相平分；矩形对角线相等，菱形对角线垂直，中位线平行且一半。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "8b",
+   "chapter": "第21章 四边形",
+   "orderInBook": 7,
+   "sets": [
+    "pb-tuxing",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-8",
+   "key": "pt-tx-8",
+   "module": "m-tuxing",
+   "name": "旋转与中心对称",
+   "plain": "旋转三要素：中心、方向、角度；对应点到中心距离相等，连线夹角=旋转角；中心对称旋转 180°。",
+   "frequency": 4,
+   "difficulty": 2,
+   "book": "9a",
+   "chapter": "第28章 旋转",
+   "orderInBook": 8,
+   "sets": [
+    "pb-tuxing",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-9",
+   "key": "pt-tx-9",
+   "module": "m-tuxing",
+   "name": "圆",
+   "plain": "垂径定理与勾股联用；同弧圆周角是圆心角一半；直径所对圆周角是直角。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9a",
+   "chapter": "第29章 圆",
+   "orderInBook": 9,
+   "sets": [
+    "pb-tuxing",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-10",
+   "key": "pt-tx-10",
+   "module": "m-tuxing",
+   "name": "直线与圆的位置关系",
+   "plain": "有切点连半径得垂直；切线长相等，圆心与圆外点连线平分夹角。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9a",
+   "chapter": "第30章 直线与圆的位置关系",
+   "orderInBook": 10,
+   "sets": [
+    "pb-tuxing",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-11",
+   "key": "pt-tx-11",
+   "module": "m-tuxing",
+   "name": "相似",
+   "plain": "两角相等、两边成比例且夹角相等、三边成比例；周长比=相似比，面积比=相似比平方；位似对应点连线过位似中心。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9b",
+   "chapter": "第31章 相似",
+   "orderInBook": 11,
+   "sets": [
+    "pb-tuxing",
+    "sync-9b"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "fangfa",
+    "moxing"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-12",
+   "key": "pt-tx-12",
+   "module": "m-tuxing",
+   "name": "锐角三角函数",
+   "plain": "sin=对/斜、cos=邻/斜、tan=对/邻；特殊角值与解直角三角形是测量应用的核心。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "9b",
+   "chapter": "第32章 锐角三角函数",
+   "orderInBook": 12,
+   "sets": [
+    "pb-tuxing",
+    "sync-9b"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tx-13",
+   "key": "pt-tx-13",
+   "module": "m-tuxing",
+   "name": "投影与视图",
+   "plain": "主视图从正看、左视图从左看、俯视图从上看；长对正、高平齐、宽相等。",
+   "frequency": 3,
+   "difficulty": 1,
+   "book": "9b",
+   "chapter": "第33章 投影与视图",
+   "orderInBook": 13,
+   "sets": [
+    "pb-tuxing",
+    "sync-9b"
+   ],
+   "playbooks": [
+    "pb-tuxing",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tj-1",
+   "key": "pt-tj-1",
+   "module": "m-tongji",
+   "name": "数据的收集、整理与描述",
+   "plain": "普查全面、抽样省力但必须随机；扇形看占比、条形看数量、折线看变化。",
+   "frequency": 3,
+   "difficulty": 1,
+   "book": "7b",
+   "chapter": "第12章 数据的收集、整理与描述",
+   "orderInBook": 1,
+   "sets": [
+    "pb-tongji",
+    "sync-7b"
+   ],
+   "playbooks": [
+    "pb-tongji",
+    "pb-g1"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tj-2",
+   "key": "pt-tj-2",
+   "module": "m-tongji",
+   "name": "数据的分析",
+   "plain": "平均数、中位数、众数描述集中趋势；方差描述波动，越小越稳定。",
+   "frequency": 4,
+   "difficulty": 2,
+   "book": "8b",
+   "chapter": "第24章 数据的分析",
+   "orderInBook": 2,
+   "sets": [
+    "pb-tongji",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-tongji",
+    "pb-g2"
+   ],
+   "reciteKinds": [
+    "gainian"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-tj-3",
+   "key": "pt-tj-3",
+   "module": "m-tongji",
+   "name": "随机事件的概率",
+   "plain": "必然 1、不可能 0、随机在 0~1；两步试验列表或树状图不重不漏，频率稳定于概率。",
+   "frequency": 5,
+   "difficulty": 2,
+   "book": "9b",
+   "chapter": "第34章 随机事件的概率",
+   "orderInBook": 3,
+   "sets": [
+    "pb-tongji",
+    "sync-9b"
+   ],
+   "playbooks": [
+    "pb-tongji",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "gainian",
+    "fangfa"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-zh-1",
+   "key": "pt-zh-1",
+   "module": "m-zonghe",
+   "name": "一次函数与方程、不等式",
+   "plain": "kx+b=0 的根是图象与 x 轴交点横坐标；kx+b>0 看图象在 x 轴上方部分的 x 范围。",
+   "frequency": 5,
+   "difficulty": 3,
+   "book": "8b",
+   "chapter": "第23章 一次函数",
+   "orderInBook": 1,
+   "sets": [
+    "pb-hanshu",
+    "pb-zonghe",
+    "sync-8b"
+   ],
+   "playbooks": [
+    "pb-hanshu",
+    "pb-zonghe"
+   ],
+   "reciteKinds": [
+    "jielun",
+    "fangfa",
+    "sixiang"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-zh-2",
+   "key": "pt-zh-2",
+   "module": "m-zonghe",
+   "name": "二次函数与几何综合",
+   "plain": "把线段、面积、存在性化成二次函数或方程；先设坐标，再用距离/面积公式列式，最后分类讨论。",
+   "frequency": 5,
+   "difficulty": 4,
+   "book": "9a",
+   "chapter": "第26章 二次函数",
+   "orderInBook": 2,
+   "sets": [
+    "pb-zonghe",
+    "pb-hanshu",
+    "sync-9a"
+   ],
+   "playbooks": [
+    "pb-zonghe",
+    "pb-g3"
+   ],
+   "reciteKinds": [
+    "jielun",
+    "fangfa",
+    "sixiang"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-zh-3",
+   "key": "pt-zh-3",
+   "module": "m-zonghe",
+   "name": "相似测量与解直角三角形应用",
+   "plain": "同一时刻物高与影长成比例；仰角俯角从水平线量起，坡度=tanα。",
+   "frequency": 4,
+   "difficulty": 3,
+   "book": "9b",
+   "chapter": "第32章 锐角三角函数",
+   "orderInBook": 13,
+   "sets": [
+    "pb-zonghe",
+    "pb-tuxing",
+    "sync-9b"
+   ],
+   "playbooks": [
+    "pb-zonghe",
+    "pb-tuxing"
+   ],
+   "reciteKinds": [
+    "yingyong",
+    "fangfa",
+    "sixiang"
+   ],
+   "stages": [
+    "all"
+   ]
+  },
+  {
+   "id": "pt-zh-4",
+   "key": "pt-zh-4",
+   "module": "m-zonghe",
+   "name": "综合与实践：建模与表达",
+   "plain": "读题圈条件、设未知数、列式求解、检验作答；解答题写“设、列、解、验、答”，步骤分就是得分点。",
+   "frequency": 4,
+   "difficulty": 3,
+   "book": "8b",
+   "chapter": "综合与实践",
+   "orderInBook": 4,
+   "sets": [
+    "pb-zonghe",
+    "pb-guifan"
+   ],
+   "playbooks": [
+    "pb-zonghe",
+    "pb-guifan"
+   ],
+   "reciteKinds": [
+    "fangfa",
+    "shihua",
+    "sixiang"
+   ],
+   "stages": [
+    "all"
+   ]
+  }
+ ]
+}

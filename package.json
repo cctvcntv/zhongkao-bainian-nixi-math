@@ -1,0 +1,32 @@
+{
+  "name": "zhongkao-100-math",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "百日逆袭 · 中考数学：小初衔接/初一/初二/初三四学段 × 七上至九下教材册次进度同步，图景公式卡、每日精讲、题型攻略、压轴题工坊、专注自习室、速算闯关与 AI 助学",
+  "scripts": {
+    "dev": "concurrently -k \"node --no-warnings server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node --no-warnings server/index.js",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node --no-warnings scripts/smoke.mjs",
+    "test": "node --no-warnings scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
